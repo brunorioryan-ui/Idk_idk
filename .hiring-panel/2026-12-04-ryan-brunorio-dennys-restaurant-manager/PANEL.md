@@ -34,3 +34,6 @@ New facts: Chick-fil-A (2 years) and Wendy's (8 months), ages 16-18; trained 6 p
 Assumed: titles "Team Member" (Chick-fil-A) and "Crew Member" (Wendy's).
 
 Re-screen: REJECT for Restaurant Manager, but the screen now reads the resume as a likely Manager-in-Training candidate. It now has restaurant, operations, inventory, customer service, team leadership and ServSafe. Still missing: dates and locations for the restaurant jobs, a management title, scheduling and P&L. After the re-screen, "hospitality and guest satisfaction" was added to Skills and the PulmoSentinel line was cut.
+
+## Round 3 (Ryan's answers)
+Confirmed title: Crew Member. He worked as a floater at every station, trained 3 people on order taking, counted cash drawers and handled many guest complaints. Chick-fil-A and Wendy's are combined into one entry because the answers did not say which job each duty came from. Total trained across roles: 9 (6 at My Brother's Keeper, 3 in restaurants). Dates and cities for the restaurant jobs are still needed.

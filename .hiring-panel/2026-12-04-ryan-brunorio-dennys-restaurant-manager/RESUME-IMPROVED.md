@@ -1,16 +1,18 @@
-# Improved Resume: Restaurant Manager (Denny's franchise), Round 2
+# Improved Resume: Restaurant Manager (Denny's franchise), Round 3
 
 ```
-                                           RYAN BRUNORIO
-                              Lakeland, FL | (813) 858-8374 | brunorioryan@gmail.com
+                                          RYAN BRUNORIO
+                             Lakeland, FL | (813) 858-8374 | brunorioryan@gmail.com
 SUMMARY
-Quick-service restaurant team member (Chick-fil-A, 2 years; Wendy's, 8 months) who moved into supervisory
-work: trained 6 team members and ran daily operations and inventory for a 100+ person weekly food and supply
-program. High-volume customer service and cash handling at Wells Fargo. Trilingual (English, Portuguese,
-Spanish). Available nights and weekends. Studying Supervision and Management.
+Quick-service restaurant crew member and floater (Chick-fil-A, 2 years; Wendy's, 8 months) who moved into
+supervisory work. Trained 9 team members across two roles; ran daily operations and inventory for a 100+ person
+weekly food and supply program. High-volume customer service and cash handling at Wells Fargo. Trilingual
+(English, Portuguese, Spanish). Available nights and weekends. Studying Supervision and Management.
 RESTAURANT & RETAIL EXPERIENCE
-Team Member, Chick-fil-A | 2 years
-Crew Member, Wendy's | 8 months
+Crew Member (Floater), Chick-fil-A and Wendy's | Chick-fil-A: 2 years | Wendy's: 8 months
+• Worked every station as the team's floater, covering wherever the shift needed help
+• Trained 3 new team members on order taking
+• Counted cash drawers and handled frequent guest complaints
 Pharmacy Technician (Part-Time), CVS Pharmacy | Pelham, NY | Jan 2024 - Aug 2024
 • Packaged prescriptions, stocked shelves and kept the store clean; handled opening and closing duties
 SUPERVISORY & CUSTOMER SERVICE EXPERIENCE
@@ -43,15 +45,15 @@ Polk State College, B.A.S. in Supervision and Management | Lakeland, FL | Expect
 Polk State College, Associate in Arts | Lakeland, FL | Completed Summer 2026
 • GPA: 3.587 | Dean's List; President's List (2x); Phi Theta Kappa | Convocation Speaker (August 2026)
 SKILLS
-Operations: opening and closing; inventory and stocking; staff training; event setup and logistics; cash handling;
-team leadership
+Operations: opening and closing; cash drawer counts; inventory and stocking; staff training; event setup and
+logistics; cash handling; team leadership
 Food safety: ServSafe Manager certification: ready to complete on hire
-Hospitality and guest satisfaction: high-volume customer service; needs assessment; product referrals
+Hospitality and guest satisfaction: high-volume customer service; guest complaint resolution; needs
+assessment; product referrals
 Tools: Excel (advanced); PowerPoint; AS400
 Languages: Trilingual in English, Portuguese and Spanish
 ```
 
 ## [ADD] Still needed
-1. Chick-fil-A and Wendy's: city and month/year start and end dates, and your exact titles (assumed "Team Member" and "Crew Member").
-2. What you did there: register, drive-thru, kitchen, training new hires, opening or closing, any trainer or shift lead role.
-3. Did you ever build a schedule, count a cash drawer at close, or handle a guest complaint?
+1. Chick-fil-A and Wendy's: city and start/end month and year. With those, the two jobs can be split into separate dated entries.
+2. Did the floater duties, training and cash counts happen at both jobs or mainly at one?
