@@ -62,3 +62,7 @@ Confirmed title: Crew Member. He worked as a floater at every station, trained 3
 
 ### Re-screen of version 4
 REJECT before, REJECT after for Restaurant Manager. All key terms except scheduling and P&L now appear. The screen now reads Ryan as a "strong Manager-in-Training or shift lead candidate, possible Assistant Manager." Remaining blockers: undated restaurant jobs, crew-level title, ServSafe not held.
+
+## Version 5 (Ryan's title update)
+Titles per Ryan: Team Lead at Chick-fil-A (2 years); Crew Member at Wendy's (8 months). The two jobs are now separate entries.
+Assumed: the training, guest-complaint and cash-drawer duties are placed under Chick-fil-A, and the floater duty under Wendy's. Ryan to confirm.

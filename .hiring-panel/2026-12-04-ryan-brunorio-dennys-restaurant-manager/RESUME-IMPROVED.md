@@ -1,18 +1,19 @@
-# Improved Resume: Restaurant Manager (Denny's franchise), Version 4
+# Improved Resume: Restaurant Manager (Denny's franchise), Version 5
 
 ```
-                                         RYAN BRUNORIO
+                                          RYAN BRUNORIO
                              Lakeland, FL | (813) 858-8374 | brunorioryan@gmail.com
 SUMMARY
-Hands-on team leader with 2+ years of quick-service restaurant experience at Chick-fil-A and Wendy's, working
-every station, training new hires, counting cash drawers and handling guest complaints. Has trained 9 team
-members and supervised daily operations and inventory for a 100+ person weekly food program. Trilingual
+Former Chick-fil-A Team Lead with 2+ years of quick-service restaurant experience (Chick-fil-A and Wendy's):
+training new hires, counting cash drawers, handling guest complaints and working every station. Has trained 9
+team members and supervised daily operations and inventory for a 100+ person weekly food program. Trilingual
 (English, Portuguese, Spanish). Available nights and weekends. Studying Supervision and Management.
 FOOD SERVICE & RETAIL EXPERIENCE
-Crew Member (Floater), Chick-fil-A and Wendy's | Chick-fil-A: 2 years | Wendy's: 8 months
-• Worked every station as the team's floater, covering wherever the shift needed help
+Team Lead, Chick-fil-A | 2 years
 • Trained 3 new team members on order taking
 • Handled guest complaints on the floor and counted cash drawers
+Crew Member (Floater), Wendy's | 8 months
+• Worked every station as the team's floater, covering wherever the shift needed help
 Pharmacy Technician (Part-Time), CVS Pharmacy | Pelham, NY | Jan 2024 - Aug 2024
 • Opened and closed the store; stocked shelves, kept the store clean and packaged prescriptions
 SUPERVISORY & STAFF MANAGEMENT EXPERIENCE
@@ -26,13 +27,13 @@ Personal Banker, Wells Fargo | Lakeland, FL | May 2026 - October 2026
   when a need fell outside my role
 • Handled cash transactions: deposits, withdrawals, check cashing, wires and foreign currency orders; trained in
   fraud prevention and BSA/AML compliance
-• Opened 25-40 accounts and submitted 12-17 loan applications per month for individuals, small businesses
-  and nonprofits
+• Opened 25-40 accounts and submitted 12-17 loan applications per month for individuals, small businesses and
+  nonprofits
 Accounting Intern, Podell, Schwartz, Schester & Banfield, CPAs | New York, NY | Jan 2024 - Aug 2024
-• Led a 5-person team that corrected billing records and closed out 130+ client billables, moving more than 63%
-  of client accounts off the firm's legacy AS400 system
-• Prepared invoices, posted and matched payments, and tracked accounts receivable for 700+ of the firm's
-  900+ clients
+• Led a 5-person team that corrected billing records and closed out 130+ client billables, moving more than 63% of
+  client accounts off the firm's legacy AS400 system
+• Prepared invoices, posted and matched payments, and tracked accounts receivable for 700+ of the firm's 900+
+  clients
 LEADERSHIP & SERVICE
 • Founder, Financial Management Association chapter, Polk State College: launched it, grew it to 35 members,
   then handed leadership to student officers
@@ -53,7 +54,7 @@ Languages: Trilingual in English, Portuguese and Spanish
 ```
 
 ## [ADD] Still needed
-1. Chick-fil-A and Wendy's: city, start and end month and year. With these, they become two separate dated entries. This is the top fix.
-2. Did you ever build a schedule, cover a shift lead, hold keys, or make the cash deposit?
-3. Any outcome from guest complaints (for example, a comped meal that kept a regular coming back, or praise from a manager)?
-4. ServSafe Food Protection Manager: book the exam. The line then becomes "ServSafe Food Protection Manager (exam scheduled [month])" or "Certified [month year]".
+1. Chick-fil-A and Wendy's: city, and start and end month and year.
+2. Confirm the duty placement (assumed): training, complaints and cash drawers at Chick-fil-A; floater at Wendy's.
+3. As Team Lead: did you run shifts, build schedules, hold keys or make deposits? How many people were on your shifts?
+4. ServSafe Food Protection Manager: exam date once booked.
