@@ -1,0 +1,30 @@
+# Hiring Panel: Ryan Brunorio, Restaurant Manager (Denny's franchise, independently owned)
+
+Input: the uploaded resume, an older finance version (AA GPA 3.64, bilingual, BAS GPA 4.0). The rebuild uses the current verified facts instead: AA GPA 3.587, trilingual, BAS in Supervision and Management, no BAS GPA.
+
+## Verdicts
+| Reviewer | Verdict | Deciding point |
+|---|---|---|
+| Automated screen | REJECT | Missing "restaurant", "hospitality", "guest satisfaction", "scheduling", "P&L", "ServSafe"; finance filler |
+| Hiring manager (decision) | NO (would consider for Manager-in-Training or Assistant Manager) | No restaurant job anywhere; IB signals and a 2028 degree read as a stopgap |
+| Reader: hiring manager | PASS | "Ran daily operations and inventory..." is the closest thing to running a floor, and it isn't one |
+| Reader: rival applicant | PASS | "SEO Career, Investment Banking Track (AIIB Fellow)..." signals a short stay |
+| Reader: CEO | PASS | Activity counts, not results; no sales, labor or guest-score outcomes |
+| Reader: recruiter | PASS | The top third is a bank-lending research paper |
+| Reader: teammate | MAYBE, leaning PASS | Wall Street Prep/Forage line; nothing on working a busy floor, nights or weekends |
+
+## Mistakes, worst first
+1. **No restaurant, food service or hourly-crew experience.** Flagged by all 7. A resume can't fix this.
+2. **The page is built for investment banking.** "SEO Career, Investment Banking Track", "Wall Street Prep", "KKR 'See Yourself Here' series", "Perella Weinberg". Readers expect him to leave within a year. Flagged by 6 (screen, both hiring managers, rival, CEO, teammate).
+3. **Research section at the top:** "How Rising Interest Rates Reshape Regional Bank Lending Strategies". Irrelevant here, and it takes the prime space. Flagged by recruiter and hiring manager.
+4. **Posting keywords are missing:** hospitality, guest satisfaction, staff management, scheduling, P&L, ServSafe. Flagged by screen and reader hiring manager.
+5. **Availability is in doubt:** "Expected Summer 2028" plus a startup, with nights and weekends never addressed. Flagged by recruiter, CEO, rival, teammate and hiring manager.
+6. **Activity instead of results:** "Opened 25-40 accounts", "Served 50-72 clients weekly". Flagged by CEO.
+7. **Short, ended tenure:** "Wells Fargo | May 2026 - October 2026". Flagged by rival, CEO, recruiter and hiring manager.
+8. **Leadership is not shift leadership:** "Led a 5-person team that corrected billing records". Flagged by screen, reader hiring manager, CEO.
+9. **Jargon and vague dates:** "(OPS, Part-Time)"; "2026 - Present". Flagged by screen.
+
+## Re-screen of the rebuild
+REJECT before, REJECT after. The rebuild clears the finance filler and adds operations, customer service, inventory and team-leadership terms. The re-screen still rejects it: there is no restaurant, staff management, scheduling, P&L or ServSafe evidence. The re-screen also flagged the job order and two empty entries; both are fixed in the final PDF.
+
+This is a structured second opinion made by language models. It does not guarantee an interview or a job.
