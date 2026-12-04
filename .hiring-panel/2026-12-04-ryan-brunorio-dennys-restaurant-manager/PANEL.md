@@ -37,3 +37,28 @@ Re-screen: REJECT for Restaurant Manager, but the screen now reads the resume as
 
 ## Round 3 (Ryan's answers)
 Confirmed title: Crew Member. He worked as a floater at every station, trained 3 people on order taking, counted cash drawers and handled many guest complaints. Chick-fil-A and Wendy's are combined into one entry because the answers did not say which job each duty came from. Total trained across roles: 9 (6 at My Brother's Keeper, 3 in restaurants). Dates and cities for the restaurant jobs are still needed.
+
+## Round 4: full panel on version 3 (uploaded by Ryan)
+| Reviewer | Verdict | Deciding point |
+|---|---|---|
+| Automated screen | REJECT | Restaurant entry has no dates or location; CVS and Podell share identical dates; scheduling, P&L and staff management missing; ServSafe not held |
+| Hiring manager (decision) | NO for Restaurant Manager; would call for shift lead or Manager-in-Training | Summary opens with "crew member and floater"; never a shift lead; undated restaurant jobs |
+| Reader: hiring manager | PASS (would talk shift lead or manager trainee) | "Worked every station as the team's floater" works the shift, doesn't run it |
+| Reader: rival applicant | PASS | Summary leads with crew-level title; no ServSafe; no scheduling or food/labor cost |
+| Reader: CEO | PASS (would talk shift lead) | "handled frequent guest complaints": no outcome, sounds like a troubled store |
+| Reader: recruiter | MAYBE, leaning PASS | Two employers on one undated line; CVS bullet weak |
+| Reader: teammate | MAYBE (would train him as shift lead tomorrow) | "frequent" complaints reads badly; never led a restaurant shift |
+
+### Mistakes, worst first
+1. **No management title and never ran a shift** ("Crew Member (Floater)"). All 7 flagged it; a resume can't fix it.
+2. **Restaurant jobs have no dates or city, and two employers share one line.** Flagged by 6 (screen, hiring manager, rival, recruiter, CEO, reader hiring manager).
+3. **ServSafe isn't held:** "ready to complete on hire". Flagged by all 5 who checked.
+4. **"handled frequent guest complaints" reads as a troubled store, with no outcome.** Flagged by CEO, teammate, recruiter, screen, hiring manager. Fixed.
+5. **The summary opens with "crew member and floater", and its "supervisory work" was outside restaurants.** Flagged by rival, hiring manager, recruiter. Fixed: it now leads with restaurant experience and actions.
+6. **Missing terms:** scheduling, P&L, staff management, food service. The last two are fixed in the section names; scheduling and P&L need real facts.
+7. **CVS and Podell overlap (Jan to Aug 2024).** Flagged by screen and hiring manager. True: part-time and full-time. Be ready to explain it.
+8. **Short Wells Fargo stint, degree until 2028, finance lean.** Flagged by rival, CEO, reader hiring manager, teammate. Address it in the interview.
+9. **Filler:** Wells Fargo Global Career Accelerator, JA. Cut.
+
+### Re-screen of version 4
+REJECT before, REJECT after for Restaurant Manager. All key terms except scheduling and P&L now appear. The screen now reads Ryan as a "strong Manager-in-Training or shift lead candidate, possible Assistant Manager." Remaining blockers: undated restaurant jobs, crew-level title, ServSafe not held.
