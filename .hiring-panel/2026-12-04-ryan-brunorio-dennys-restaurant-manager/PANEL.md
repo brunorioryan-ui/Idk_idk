@@ -28,3 +28,9 @@ Input: the uploaded resume, an older finance version (AA GPA 3.64, bilingual, BA
 REJECT before, REJECT after. The rebuild clears the finance filler and adds operations, customer service, inventory and team-leadership terms. The re-screen still rejects it: there is no restaurant, staff management, scheduling, P&L or ServSafe evidence. The re-screen also flagged the job order and two empty entries; both are fixed in the final PDF.
 
 This is a structured second opinion made by language models. It does not guarantee an interview or a job.
+
+## Round 2 (after Ryan's answers, 2026-12-04)
+New facts: Chick-fil-A (2 years) and Wendy's (8 months), ages 16-18; trained 6 people and did supervisory work at My Brother's Keeper; CVS duties (packaged prescriptions, stocked, cleaned, opened and closed); free on weeknights and weekends; no ServSafe yet.
+Assumed: titles "Team Member" (Chick-fil-A) and "Crew Member" (Wendy's).
+
+Re-screen: REJECT for Restaurant Manager, but the screen now reads the resume as a likely Manager-in-Training candidate. It now has restaurant, operations, inventory, customer service, team leadership and ServSafe. Still missing: dates and locations for the restaurant jobs, a management title, scheduling and P&L. After the re-screen, "hospitality and guest satisfaction" was added to Skills and the PulmoSentinel line was cut.
