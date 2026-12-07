@@ -5,6 +5,11 @@ PDF: `Brunorio_Ryan_PTP_Finance_Intern.pdf`
 ```
                                           RYAN BRUNORIO
          Lakeland, FL | (813) 858-8374 | brunorioryan@gmail.com | linkedin.com/in/ryan-brunorio-727734261
+SUMMARY
+Business student at Polk State College pursuing a career in finance, with hands-on accounting experience at a
+CPA firm: posting and matching client payments, invoicing and tracking accounts receivable for 700+ clients.
+Reconciled a cash drawer daily as a Wells Fargo personal banker. Advanced Excel and Microsoft Office user
+with strong written and oral communication (Convocation Speaker, 2026). Local to Lakeland; available part-time.
 EDUCATION
 Polk State College, B.A.S. in Supervision and Management | Lakeland, FL | Expected Summer 2028
 • Concentration: Business Administration | Currently enrolled

@@ -26,3 +26,6 @@ Input: `Brunorio_Ryan_Resume_Finance.pdf` (Ryan's own finance version).
 REJECT before, REJECT after. The automated screen rejects on the enrollment requirement in both versions. All other checks pass, and data entry, matching, verification, Excel and Microsoft Office now appear. The re-screen estimates a 50-60% interview chance if a human reads it.
 
 This is a structured second opinion made by language models. It does not guarantee an interview or a job.
+
+## Final version (2026-12-07)
+Added a summary (finance career goal, CPA-firm AR, daily cash reconciliation, Microsoft Office, communication, local and part-time). The request to list the major as Finance was declined because it is not his real major. Mission internship, ACT and Forage stay out.
